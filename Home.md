@@ -1,10 +1,1 @@
-<li><a href="/jfulton3/brewing-apps/wiki/abvw.cgi">Calculate Alcohol Content</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/mead.cgi">Determine Mead OG</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/sparge.cgi">Measure Sparge Water</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/boil.cgi">Forecast Post Boil Gravity</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/infusion.cgi">Assess Infusion Water Temperature</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/gravity.cgi">Correct Specific Gravity for Temperature</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/units.shtml">Convert Measuement Units</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/enzymes.html">Enzyme Conversion Ranges</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/srm.html">SRM Chart</a></li>
-<li><a href="/jfulton3/brewing-apps/wiki/bjcp.html">2015 BJCP Guidelines</a></li>
+ 
